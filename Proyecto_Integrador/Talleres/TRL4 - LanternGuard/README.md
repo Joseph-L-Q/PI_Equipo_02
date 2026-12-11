@@ -93,15 +93,52 @@ Para TRL 4, el equipo definió como **componentes básicos** los del subsistema 
 
 <p align="center"><strong>Tabla 1. Correspondencia con los indicadores de TRL 4</strong></p>
 
-| Criterio de la Directiva | Evidencia de este documento | Estado | Siguiente paso (TRL 5) |
-|---|---|---|---|
-| Prototipo con componentes básicos integrados | ESP32-S3, dos Arducam Mega y PC por USB serial (Figuras 5 a 8). Anillos LED en el montaje (Figura 3) | Cumple | Integrar MPU6050, LoRa y LED sincronizado con la captura |
-| Prueba en ambiente simulado | Banco de laboratorio en seco con una escena de interior (Figuras 1, 2, 7 y 8) | Cumple en laboratorio | Probar con una linterna o malla en condiciones cercanas a las reales |
-| Resultados que ponen a prueba las principales características | Captura y recepción de una pareja de imágenes de dos cámaras (Tabla 6) | Cumple en laboratorio | Repetir las capturas y evaluar la calidad de imagen para inspección |
-| Resultados de ensayos a nivel laboratorio | Figuras 4 a 8 y Tablas 5 y 6 | Cumple | Adjuntar los JPEG originales, el firmware final y una bitácora con fechas |
-| Pruebas de baja fidelidad | Montaje provisional en protoboard | Cumple | Pruebas de alta fidelidad con el prototipo ensamblado |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Criterio de la Directiva</th>
+<th align="center">Evidencia de este documento</th>
+<th align="center">Estado</th>
+<th align="center">Siguiente paso (TRL 5)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Prototipo con componentes básicos integrados</td>
+<td align="center">ESP32-S3, dos Arducam Mega y PC por USB serial (Figuras 5 a 8). Anillos LED en el montaje (Figura 3)</td>
+<td align="center">Cumple</td>
+<td align="center">Integrar MPU6050, LoRa y LED sincronizado con la captura</td>
+</tr>
+<tr>
+<td align="center">Prueba en ambiente simulado</td>
+<td align="center">Banco de laboratorio en seco con una escena de interior (Figuras 1, 2, 7 y 8)</td>
+<td align="center">Cumple en laboratorio</td>
+<td align="center">Probar con una linterna o malla en condiciones cercanas a las reales</td>
+</tr>
+<tr>
+<td align="center">Resultados que ponen a prueba las principales características</td>
+<td align="center">Captura y recepción de una pareja de imágenes de dos cámaras (Tabla 6)</td>
+<td align="center">Cumple en laboratorio</td>
+<td align="center">Repetir las capturas y evaluar la calidad de imagen para inspección</td>
+</tr>
+<tr>
+<td align="center">Resultados de ensayos a nivel laboratorio</td>
+<td align="center">Figuras 4 a 8 y Tablas 5 y 6</td>
+<td align="center">Cumple</td>
+<td align="center">Adjuntar los JPEG originales, el firmware final y una bitácora con fechas</td>
+</tr>
+<tr>
+<td align="center">Pruebas de baja fidelidad</td>
+<td align="center">Montaje provisional en protoboard</td>
+<td align="center">Cumple</td>
+<td align="center">Pruebas de alta fidelidad con el prototipo ensamblado</td>
+</tr>
+</tbody>
+</table>
+</div>
 
-*Nota. La correspondencia se refiere al subsistema de adquisición de imágenes.*
+<p align="center"><em>Nota. La correspondencia se refiere al subsistema de adquisición de imágenes.</em></p>
 
 ## 2. Arquitectura prevista y arquitectura ensayada
 
@@ -111,30 +148,121 @@ Para TRL 4, el equipo definió como **componentes básicos** los del subsistema 
 
 <p align="center"><strong>Tabla 2. Estado por subsistema</strong></p>
 
-| Subsistema o enlace | Evidencia disponible | Resultado en TRL 4 | Siguiente etapa (TRL 5) |
-|---|---|---|---|
-| Dos cámaras y ESP32-S3 | Figuras 4 a 8 | Las dos cámaras iniciaron y se recibió una pareja de JPEG en la PC | Repetir la prueba, comprobar su estabilidad y adjuntar el firmware final |
-| Dos anillos LED | Figura 3 | Los dos anillos se encendieron en banco | Sincronizar con la captura y medir consumo y calidad de luz |
-| MPU6050 | Pruebas I²C previas | Detección y lecturas en pruebas independientes | Integrar con las cámaras, con calibración y registro de lecturas |
-| Enlace USB serial al PC | Figura 6 | Se recibieron y guardaron las imágenes de CAM1 y CAM2 | Definir el protocolo completo y la recuperación ante fallos |
-| LoRa 915 MHz | Ensayos independientes de TRL3 | Comunicación probada por separado | Transmitir la pareja de imágenes hasta una estación en tierra |
-| Boya, panel y batería | Arquitectura objetivo | Diseño previsto | Medir autonomía y balance de energía |
-| Aplicativo e IA | Objetivo de desarrollo | Fuera del alcance de TRL 4 | Almacenamiento integrado y evaluación con datos reales |
-| Carcasa y operación marina | Pruebas de sellado con agua, con filtraciones | Carcasa en desarrollo | Corregir el sellado y probar presión, corrosión e inmersión |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Subsistema o enlace</th>
+<th align="center">Evidencia disponible</th>
+<th align="center">Resultado en TRL 4</th>
+<th align="center">Siguiente etapa (TRL 5)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Dos cámaras y ESP32-S3</td>
+<td align="center">Figuras 4 a 8</td>
+<td align="center">Las dos cámaras iniciaron y se recibió una pareja de JPEG en la PC</td>
+<td align="center">Repetir la prueba, comprobar su estabilidad y adjuntar el firmware final</td>
+</tr>
+<tr>
+<td align="center">Dos anillos LED</td>
+<td align="center">Figura 3</td>
+<td align="center">Los dos anillos se encendieron en banco</td>
+<td align="center">Sincronizar con la captura y medir consumo y calidad de luz</td>
+</tr>
+<tr>
+<td align="center">MPU6050</td>
+<td align="center">Pruebas I²C previas</td>
+<td align="center">Detección y lecturas en pruebas independientes</td>
+<td align="center">Integrar con las cámaras, con calibración y registro de lecturas</td>
+</tr>
+<tr>
+<td align="center">Enlace USB serial al PC</td>
+<td align="center">Figura 6</td>
+<td align="center">Se recibieron y guardaron las imágenes de CAM1 y CAM2</td>
+<td align="center">Definir el protocolo completo y la recuperación ante fallos</td>
+</tr>
+<tr>
+<td align="center">LoRa 915 MHz</td>
+<td align="center">Ensayos independientes de TRL3</td>
+<td align="center">Comunicación probada por separado</td>
+<td align="center">Transmitir la pareja de imágenes hasta una estación en tierra</td>
+</tr>
+<tr>
+<td align="center">Boya, panel y batería</td>
+<td align="center">Arquitectura objetivo</td>
+<td align="center">Diseño previsto</td>
+<td align="center">Medir autonomía y balance de energía</td>
+</tr>
+<tr>
+<td align="center">Aplicativo e IA</td>
+<td align="center">Objetivo de desarrollo</td>
+<td align="center">Fuera del alcance de TRL 4</td>
+<td align="center">Almacenamiento integrado y evaluación con datos reales</td>
+</tr>
+<tr>
+<td align="center">Carcasa y operación marina</td>
+<td align="center">Pruebas de sellado con agua, con filtraciones</td>
+<td align="center">Carcasa en desarrollo</td>
+<td align="center">Corregir el sellado y probar presión, corrosión e inmersión</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ## 3. Materiales, entorno y montaje
 
 <p align="center"><strong>Tabla 3. Componentes y herramientas de las pruebas</strong></p>
 
-| Elemento | Cantidad o configuración | Función y observación |
-|---|---|---|
-| ESP32-S3 Dev Module | 1 controlador de banco | Adquisición de imágenes. Es distinto de la placa Heltec usada en los ensayos LoRa |
-| Arducam Mega | 2 módulos de 5 MP | CAM1 y CAM2. En la prueba, las imágenes se visualizaron a 640 × 480 |
-| Anillos WS2812B | 2 anillos de 8 LED | Iluminación auxiliar. Datos en GPIO4 y GPIO5 |
-| MPU6050 | Sensor usado en pruebas previas | Mide aceleración e inclinación |
-| Protoboard y cables | Montaje provisional | Distribuyen las señales y la alimentación |
-| PC, USB y Arduino IDE | Arduino IDE 2.3.11 | Programación. Selección ESP32S3 Dev Module, COM13 y 115200 baudios |
-| Python y VS Code | Script `recibir_foto.py` | Solicita, recibe y guarda las fotografías |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Elemento</th>
+<th align="center">Cantidad o configuración</th>
+<th align="center">Función y observación</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">ESP32-S3 Dev Module</td>
+<td align="center">1 controlador de banco</td>
+<td align="center">Adquisición de imágenes. Es distinto de la placa Heltec usada en los ensayos LoRa</td>
+</tr>
+<tr>
+<td align="center">Arducam Mega</td>
+<td align="center">2 módulos de 5 MP</td>
+<td align="center">CAM1 y CAM2. En la prueba, las imágenes se visualizaron a 640 × 480</td>
+</tr>
+<tr>
+<td align="center">Anillos WS2812B</td>
+<td align="center">2 anillos de 8 LED</td>
+<td align="center">Iluminación auxiliar. Datos en GPIO4 y GPIO5</td>
+</tr>
+<tr>
+<td align="center">MPU6050</td>
+<td align="center">Sensor usado en pruebas previas</td>
+<td align="center">Mide aceleración e inclinación</td>
+</tr>
+<tr>
+<td align="center">Protoboard y cables</td>
+<td align="center">Montaje provisional</td>
+<td align="center">Distribuyen las señales y la alimentación</td>
+</tr>
+<tr>
+<td align="center">PC, USB y Arduino IDE</td>
+<td align="center">Arduino IDE 2.3.11</td>
+<td align="center">Programación. Selección ESP32S3 Dev Module, COM13 y 115200 baudios</td>
+</tr>
+<tr>
+<td align="center">Python y VS Code</td>
+<td align="center">Script <code>recibir_foto.py</code></td>
+<td align="center">Solicita, recibe y guarda las fotografías</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 <p align="center"><strong><em>Figura 1. Vista general del montaje electrónico en banco.</em></strong></p>
 
@@ -152,20 +280,71 @@ Para TRL 4, el equipo definió como **componentes básicos** los del subsistema 
 
 <p align="center"><strong>Tabla 4. Conexiones del montaje de referencia</strong></p>
 
-| Dispositivo | Señal | GPIO o conexión |
-|---|---|---|
-| Ambas cámaras, bus compartido | SCK | GPIO12 |
-| Ambas cámaras, bus compartido | MISO | GPIO13 |
-| Ambas cámaras, bus compartido | MOSI | GPIO11 |
-| CAM1 | CS independiente | GPIO10 |
-| CAM2 | CS independiente | GPIO21 |
-| Cámaras | Alimentación y referencia | 5 V y GND común |
-| Anillo 1 | Datos | GPIO4 |
-| Anillo 2 | Datos | GPIO5 |
-| MPU6050, pruebas previas | SDA / SCL | GPIO8 / GPIO7 |
-| MPU6050, pruebas previas | Dirección I²C | 0x68 |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Dispositivo</th>
+<th align="center">Señal</th>
+<th align="center">GPIO o conexión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Ambas cámaras, bus compartido</td>
+<td align="center">SCK</td>
+<td align="center">GPIO12</td>
+</tr>
+<tr>
+<td align="center">Ambas cámaras, bus compartido</td>
+<td align="center">MISO</td>
+<td align="center">GPIO13</td>
+</tr>
+<tr>
+<td align="center">Ambas cámaras, bus compartido</td>
+<td align="center">MOSI</td>
+<td align="center">GPIO11</td>
+</tr>
+<tr>
+<td align="center">CAM1</td>
+<td align="center">CS independiente</td>
+<td align="center">GPIO10</td>
+</tr>
+<tr>
+<td align="center">CAM2</td>
+<td align="center">CS independiente</td>
+<td align="center">GPIO21</td>
+</tr>
+<tr>
+<td align="center">Cámaras</td>
+<td align="center">Alimentación y referencia</td>
+<td align="center">5 V y GND común</td>
+</tr>
+<tr>
+<td align="center">Anillo 1</td>
+<td align="center">Datos</td>
+<td align="center">GPIO4</td>
+</tr>
+<tr>
+<td align="center">Anillo 2</td>
+<td align="center">Datos</td>
+<td align="center">GPIO5</td>
+</tr>
+<tr>
+<td align="center">MPU6050, pruebas previas</td>
+<td align="center">SDA / SCL</td>
+<td align="center">GPIO8 / GPIO7</td>
+</tr>
+<tr>
+<td align="center">MPU6050, pruebas previas</td>
+<td align="center">Dirección I²C</td>
+<td align="center">0x68</td>
+</tr>
+</tbody>
+</table>
+</div>
 
-*Nota. Configuración de referencia del montaje de laboratorio. El esquema definitivo se presentará junto con el firmware final.*
+<p align="center"><em>Nota. Configuración de referencia del montaje de laboratorio. El esquema definitivo se presentará junto con el firmware final.</em></p>
 
 ## 4. Metodología y secuencia experimental
 
@@ -204,13 +383,50 @@ A continuación se describe la secuencia seguida en el laboratorio.
 
 <p align="center"><strong>Tabla 5. Puesta en marcha de las cámaras</strong></p>
 
-| Situación | Evidencia | Acción | Resultado |
-|---|---|---|---|
-| Reinicios o bloqueo durante `begin()` | Registro del equipo y bitácora previa de TRL3 | Revisión del cableado, de la selección SPI/CS y de los mensajes de diagnóstico | Continuó la puesta en marcha con nuevos diagnósticos |
-| Último mensaje visible en CAM1 | Figura 4 | Diagnósticos de inicio sucesivos | Sin resultado de CAM1 ni de CAM2 en esa captura |
-| Inicio de ambas cámaras | Figura 5 | Versión posterior del ensayo | Dos resultados `0`: ambas cámaras listas |
-| Datos recibidos que no forman parte del JPEG guardado | Figura 6 | Python identifica el JPEG y descarta el resto | Se guardan archivos que pueden verse; el análisis de los bytes sobrantes se hará en TRL 5 |
-| Imágenes oscuras y con orientaciones distintas | Figuras 7 y 8 | Sin corrección controlada | Ajuste de iluminación, exposición y orientación en TRL 5 |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Situación</th>
+<th align="center">Evidencia</th>
+<th align="center">Acción</th>
+<th align="center">Resultado</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Reinicios o bloqueo durante <code>begin()</code></td>
+<td align="center">Registro del equipo y bitácora previa de TRL3</td>
+<td align="center">Revisión del cableado, de la selección SPI/CS y de los mensajes de diagnóstico</td>
+<td align="center">Continuó la puesta en marcha con nuevos diagnósticos</td>
+</tr>
+<tr>
+<td align="center">Último mensaje visible en CAM1</td>
+<td align="center">Figura 4</td>
+<td align="center">Diagnósticos de inicio sucesivos</td>
+<td align="center">Sin resultado de CAM1 ni de CAM2 en esa captura</td>
+</tr>
+<tr>
+<td align="center">Inicio de ambas cámaras</td>
+<td align="center">Figura 5</td>
+<td align="center">Versión posterior del ensayo</td>
+<td align="center">Dos resultados <code>0</code>: ambas cámaras listas</td>
+</tr>
+<tr>
+<td align="center">Datos recibidos que no forman parte del JPEG guardado</td>
+<td align="center">Figura 6</td>
+<td align="center">Python identifica el JPEG y descarta el resto</td>
+<td align="center">Se guardan archivos que pueden verse; el análisis de los bytes sobrantes se hará en TRL 5</td>
+</tr>
+<tr>
+<td align="center">Imágenes oscuras y con orientaciones distintas</td>
+<td align="center">Figuras 7 y 8</td>
+<td align="center">Sin corrección controlada</td>
+<td align="center">Ajuste de iluminación, exposición y orientación en TRL 5</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ## 5. Resultados experimentales de captura dual
 
@@ -222,17 +438,56 @@ A continuación se describe la secuencia seguida en el laboratorio.
 
 <p align="center"><strong>Tabla 6. Datos de la recepción de la pareja 0001</strong></p>
 
-| Magnitud | CAM1 | CAM2 |
-|---|---:|---:|
-| Bytes recibidos | 16424 | 18472 |
-| Bytes del JPEG guardado | 14827 | 16965 |
-| Bytes descartados | 1597 | 1507 |
-| Comprobación aritmética | 16424 = 14827 + 1597 | 18472 = 16965 + 1507 |
-| Archivo en la PC | `imagenes/camara1_0001.jpg` | `imagenes/camara2_0001.jpg` |
-| Resolución en la previsualización | 640 × 480 | 640 × 480 |
-| Imagen abierta | Figura 7 | Figura 8 |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Magnitud</th>
+<th align="center">CAM1</th>
+<th align="center">CAM2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">Bytes recibidos</td>
+<td align="center">16424</td>
+<td align="center">18472</td>
+</tr>
+<tr>
+<td align="center">Bytes del JPEG guardado</td>
+<td align="center">14827</td>
+<td align="center">16965</td>
+</tr>
+<tr>
+<td align="center">Bytes descartados</td>
+<td align="center">1597</td>
+<td align="center">1507</td>
+</tr>
+<tr>
+<td align="center">Comprobación aritmética</td>
+<td align="center">16424 = 14827 + 1597</td>
+<td align="center">18472 = 16965 + 1507</td>
+</tr>
+<tr>
+<td align="center">Archivo en la PC</td>
+<td align="center"><code>imagenes/camara1_0001.jpg</code></td>
+<td align="center"><code>imagenes/camara2_0001.jpg</code></td>
+</tr>
+<tr>
+<td align="center">Resolución en la previsualización</td>
+<td align="center">640 × 480</td>
+<td align="center">640 × 480</td>
+</tr>
+<tr>
+<td align="center">Imagen abierta</td>
+<td align="center">Figura 7</td>
+<td align="center">Figura 8</td>
+</tr>
+</tbody>
+</table>
+</div>
 
-*Nota. Valores tomados de la terminal de Python (Figura 6).*
+<p align="center"><em>Nota. Valores tomados de la terminal de Python (Figura 6).</em></p>
 
 En la pareja 0001 se recibieron **34896 bytes**, de los cuales **31792 bytes** corresponden a los JPEG guardados y **3104 bytes** se descartaron, sumando las dos cámaras. Las sumas son coherentes. El análisis del contenido de los bytes descartados, por ejemplo encabezados o mensajes de depuración, se realizará en TRL 5.
 
@@ -276,17 +531,74 @@ Los criterios de cierre son propuestos; los valores numéricos se definirán ant
 
 <p align="center"><strong>Tabla 7. Pruebas planificadas para TRL 5</strong></p>
 
-| Prioridad | Prueba | Registro necesario | Criterio de cierre propuesto |
-|---|---|---|---|
-| 1 | Unificar montaje, firmware y biblioteca | Esquema por señal, versiones y código completo | Una sola configuración que pueda repetirse |
-| 2 | Repetir la captura dual | Número de intentos definido antes, registro completo y JPEG originales | Informar éxitos e intentos, con dos JPEG que se abren en cada pareja |
-| 3 | Analizar el protocolo y los descartes | Flujo serial sin procesar y longitudes de cada trama | Explicar los bytes ajenos al JPEG y detectar transferencias incompletas |
-| 4 | Comparar con luz encendida y apagada | Misma escena y distancia; imágenes originales y consumo | Medir la mejora visual y la uniformidad con un criterio acordado |
-| 5 | Calibrar e integrar el MPU6050 | Lecturas con unidades y hora de cada captura | Asociar una lectura válida a cada pareja |
-| 6 | Transmitir la pareja por LoRa 915 MHz | Registros del emisor y del receptor, tamaño, tiempo e integridad | Reconstruir en el receptor los dos JPEG y compararlos con el original |
-| 7 | Medir la energía del conjunto | Corriente y tensión en reposo, con luz, al capturar y al transmitir | Estimar la energía por ciclo y contrastarla con la autonomía objetivo |
-| 8 | Validar la carcasa y la operación acuática | Protocolo de sellado y presión, duración y revisión posterior | Documentar si hay filtraciones antes de sumergir la electrónica |
-| 9 | Aplicativo y modelo | Imágenes almacenadas por fecha y datos etiquetados | Recuperar las imágenes y evaluar el modelo con referencias reales |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Prioridad</th>
+<th align="center">Prueba</th>
+<th align="center">Registro necesario</th>
+<th align="center">Criterio de cierre propuesto</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center">Unificar montaje, firmware y biblioteca</td>
+<td align="center">Esquema por señal, versiones y código completo</td>
+<td align="center">Una sola configuración que pueda repetirse</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center">Repetir la captura dual</td>
+<td align="center">Número de intentos definido antes, registro completo y JPEG originales</td>
+<td align="center">Informar éxitos e intentos, con dos JPEG que se abren en cada pareja</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center">Analizar el protocolo y los descartes</td>
+<td align="center">Flujo serial sin procesar y longitudes de cada trama</td>
+<td align="center">Explicar los bytes ajenos al JPEG y detectar transferencias incompletas</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center">Comparar con luz encendida y apagada</td>
+<td align="center">Misma escena y distancia; imágenes originales y consumo</td>
+<td align="center">Medir la mejora visual y la uniformidad con un criterio acordado</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center">Calibrar e integrar el MPU6050</td>
+<td align="center">Lecturas con unidades y hora de cada captura</td>
+<td align="center">Asociar una lectura válida a cada pareja</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center">Transmitir la pareja por LoRa 915 MHz</td>
+<td align="center">Registros del emisor y del receptor, tamaño, tiempo e integridad</td>
+<td align="center">Reconstruir en el receptor los dos JPEG y compararlos con el original</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center">Medir la energía del conjunto</td>
+<td align="center">Corriente y tensión en reposo, con luz, al capturar y al transmitir</td>
+<td align="center">Estimar la energía por ciclo y contrastarla con la autonomía objetivo</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center">Validar la carcasa y la operación acuática</td>
+<td align="center">Protocolo de sellado y presión, duración y revisión posterior</td>
+<td align="center">Documentar si hay filtraciones antes de sumergir la electrónica</td>
+</tr>
+<tr>
+<td align="center">9</td>
+<td align="center">Aplicativo y modelo</td>
+<td align="center">Imágenes almacenadas por fecha y datos etiquetados</td>
+<td align="center">Recuperar las imágenes y evaluar el modelo con referencias reales</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 En cada prueba se registrará la fecha, el responsable, las versiones del firmware y del receptor, la alimentación, las condiciones de la escena, los tamaños por cámara, el resultado y la causa del fallo.
 
@@ -302,24 +614,104 @@ En cada prueba se registrará la fecha, el responsable, las versiones del firmwa
 
 <p align="center"><strong>Tabla 8. Relación entre los antecedentes y los resultados de esta entrega</strong></p>
 
-| Fuente | Aporte | Relación con TRL4 |
-|---|---|---|
-| [TRL3 — documento principal](../TRL3%20-%20LanternGuard/Readme.md) | Simulaciones y pruebas de banco; reconstrucción local de imágenes | Antecedente de esta etapa |
-| [TRL3 — integración electrónica y software](../TRL3%20-%20LanternGuard/Integracion_electronica_y_software.md) | Bitácora previa con la captura dual pendiente y ensayos LoRa separados | La recepción local de una pareja actualiza el estado de la captura dual |
-| Instrucciones de montaje del equipo | Materiales, conexiones y pruebas previas | Fuente de los parámetros de montaje |
-| Figuras 1 a 8 | Fotografías, capturas de Arduino, de Python y de VS Code | Evidencia de banco, de inicio de cámaras y de recepción |
-| Material técnico de diagnóstico | Variante de dos buses SPI | Referencia de diagnóstico; no es el firmware final |
-| Directiva N.º 001-2022-CONCYTEC-P, Anexo 1 | Definición e indicadores de TRL 4 y TRL 5 | Criterios usados en la Tabla 1 |
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Fuente</th>
+<th align="center">Aporte</th>
+<th align="center">Relación con TRL4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><a href="../TRL3%20-%20LanternGuard/Readme.md">TRL3 — documento principal</a></td>
+<td align="center">Simulaciones y pruebas de banco; reconstrucción local de imágenes</td>
+<td align="center">Antecedente de esta etapa</td>
+</tr>
+<tr>
+<td align="center"><a href="../TRL3%20-%20LanternGuard/Integracion_electronica_y_software.md">TRL3 — integración electrónica y software</a></td>
+<td align="center">Bitácora previa con la captura dual pendiente y ensayos LoRa separados</td>
+<td align="center">La recepción local de una pareja actualiza el estado de la captura dual</td>
+</tr>
+<tr>
+<td align="center">Instrucciones de montaje del equipo</td>
+<td align="center">Materiales, conexiones y pruebas previas</td>
+<td align="center">Fuente de los parámetros de montaje</td>
+</tr>
+<tr>
+<td align="center">Figuras 1 a 8</td>
+<td align="center">Fotografías, capturas de Arduino, de Python y de VS Code</td>
+<td align="center">Evidencia de banco, de inicio de cámaras y de recepción</td>
+</tr>
+<tr>
+<td align="center">Material técnico de diagnóstico</td>
+<td align="center">Variante de dos buses SPI</td>
+<td align="center">Referencia de diagnóstico; no es el firmware final</td>
+</tr>
+<tr>
+<td align="center">Directiva N.º 001-2022-CONCYTEC-P, Anexo 1</td>
+<td align="center">Definición e indicadores de TRL 4 y TRL 5</td>
+<td align="center">Criterios usados en la Tabla 1</td>
+</tr>
+</tbody>
+</table>
+</div>
 
 ### 9.1. Inventario de evidencias
 
-| Figura | Archivo | Tipo |
-|---|---|---|
-| 1 | [01_montaje_general.jpg](evidencias/fotos/01_montaje_general.jpg) | Fotografía del banco |
-| 2 | [02_montaje_protoboard.jpg](evidencias/fotos/02_montaje_protoboard.jpg) | Fotografía complementaria |
-| 3 | [03_anillos_led_funcionando.jpg](evidencias/fotos/03_anillos_led_funcionando.jpg) | Fotografía del encendido |
-| 4 | [07_inicializacion_doble.png](evidencias/capturas/07_inicializacion_doble.png) | Captura con el último mensaje de CAM1 |
-| 5 | [08_pruebas_arduino.png](evidencias/capturas/08_pruebas_arduino.png) | Captura con ambas cámaras listas |
-| 6 | [04_recepcion_dual_python.png](evidencias/capturas/04_recepcion_dual_python.png) | Captura de la recepción serial |
-| 7 | [05_fotografia_camara_1.png](evidencias/capturas/05_fotografia_camara_1.png) | Previsualización de la imagen de CAM1 |
-| 8 | [06_fotografia_camara_2.png](evidencias/capturas/06_fotografia_camara_2.png) | Previsualización de la imagen de CAM2 |
+<p align="center"><strong>Tabla 9. Inventario de evidencias</strong></p>
+
+<div align="center">
+<table>
+<thead>
+<tr>
+<th align="center">Figura</th>
+<th align="center">Archivo</th>
+<th align="center">Tipo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center">1</td>
+<td align="center"><a href="evidencias/fotos/01_montaje_general.jpg">01_montaje_general.jpg</a></td>
+<td align="center">Fotografía del banco</td>
+</tr>
+<tr>
+<td align="center">2</td>
+<td align="center"><a href="evidencias/fotos/02_montaje_protoboard.jpg">02_montaje_protoboard.jpg</a></td>
+<td align="center">Fotografía complementaria</td>
+</tr>
+<tr>
+<td align="center">3</td>
+<td align="center"><a href="evidencias/fotos/03_anillos_led_funcionando.jpg">03_anillos_led_funcionando.jpg</a></td>
+<td align="center">Fotografía del encendido</td>
+</tr>
+<tr>
+<td align="center">4</td>
+<td align="center"><a href="evidencias/capturas/07_inicializacion_doble.png">07_inicializacion_doble.png</a></td>
+<td align="center">Captura con el último mensaje de CAM1</td>
+</tr>
+<tr>
+<td align="center">5</td>
+<td align="center"><a href="evidencias/capturas/08_pruebas_arduino.png">08_pruebas_arduino.png</a></td>
+<td align="center">Captura con ambas cámaras listas</td>
+</tr>
+<tr>
+<td align="center">6</td>
+<td align="center"><a href="evidencias/capturas/04_recepcion_dual_python.png">04_recepcion_dual_python.png</a></td>
+<td align="center">Captura de la recepción serial</td>
+</tr>
+<tr>
+<td align="center">7</td>
+<td align="center"><a href="evidencias/capturas/05_fotografia_camara_1.png">05_fotografia_camara_1.png</a></td>
+<td align="center">Previsualización de la imagen de CAM1</td>
+</tr>
+<tr>
+<td align="center">8</td>
+<td align="center"><a href="evidencias/capturas/06_fotografia_camara_2.png">06_fotografia_camara_2.png</a></td>
+<td align="center">Previsualización de la imagen de CAM2</td>
+</tr>
+</tbody>
+</table>
+</div>
