@@ -2,7 +2,7 @@
 
 **Proyecto:** LanternGuard · **Curso:** Proyecto Integrador 2026-II · **Etapa:** Pruebas de banco para validación de subsistemas (TRL 3) y preparación de integración de laboratorio (TRL 4).
 
-> **Alcance:** Esta bitácora diferencia resultados observados de objetivos pendientes. Las fotografías de montaje e iluminación fueron proporcionadas por el equipo en la conversación de trabajo. Los archivos originales de esas fotografías y las capturas de pantalla aún deben incorporarse a la carpeta `evidencias/` de esta rama para que queden versionados y visibles en GitHub.
+> **Alcance:** Esta bitácora diferencia resultados observados de objetivos pendientes. Las fotografías de montaje e iluminación fueron proporcionadas por el equipo en la conversación de trabajo. Las fotografías del montaje quedaron versionadas en [`TRL4 - LanternGuard/evidencias/fotos`](../TRL4%20-%20LanternGuard/evidencias/fotos) y se muestran en la sección 3.
 
 ## 1. Objetivo
 
@@ -28,7 +28,19 @@ Las conexiones anteriores describen el **montaje de prueba**; no constituyen tod
 | Fotografía 04 | Vista lateral del banco con los anillos LED iluminados | Encendido y disposición física observados |
 | Fotografía 05 | Vista general del cableado y los anillos sin iluminación | Registro complementario del montaje |
 
-**Pendiente editorial:** insertar aquí las imágenes originales proporcionadas por el equipo, una vez subidas al repositorio, con sus rutas relativas y pies de figura. No sustituirlas por fotografías de referencia de internet.
+<p align="center"><img width="640" alt="Vista general del montaje en banco con la placa controladora y los dos anillos LED" src="../TRL4%20-%20LanternGuard/evidencias/fotos/01_montaje_general.jpg" /></p>
+
+<p align="center"><em>Figura 1. Vista general del montaje en banco.</em></p>
+
+<p align="center"><img width="640" alt="Montaje sobre protoboard con los dos anillos LED apagados" src="../TRL4%20-%20LanternGuard/evidencias/fotos/02_montaje_protoboard.jpg" /></p>
+
+<p align="center"><em>Figura 2. Conexiones sobre protoboard con los anillos LED sin iluminación.</em></p>
+
+<p align="center"><img width="640" alt="Dos anillos LED encendidos en el montaje de banco" src="../TRL4%20-%20LanternGuard/evidencias/fotos/03_anillos_led_funcionando.jpg" /></p>
+
+<p align="center"><em>Figura 3. Encendido simultáneo de los dos anillos LED.</em></p>
+
+*Nota.* Las tres fotografías son las versionadas en la carpeta de evidencias del TRL 4.
 
 ## 4. Pruebas de subsistemas
 
