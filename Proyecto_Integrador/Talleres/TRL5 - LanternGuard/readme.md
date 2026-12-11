@@ -56,13 +56,13 @@
 
 ---
 
-> **Resumen del nivel alcanzado.** En esta etapa se ensambló el **prototipo integrado** de LanternGuard a escala: una boya con panel solar y flotadores, un cable multihilo y un módulo sumergible con dos cámaras Arducam Mega, junto a una malla de prueba. El prototipo se probó en laboratorio, sin agua, con las imágenes enviadas por **LoRa** hasta el receptor en tres pruebas exitosas, y su funcionamiento se muestra en video (Figura 3). Son pruebas de alta fidelidad, propias de TRL 5. La prueba con agua depende de mejorar el sellado de la carcasa. La validación en el mar o en una linterna de cultivo real, la medición de autonomía y el modelo de detección de bioincrustación corresponden a etapas posteriores.
+> **Resumen del nivel alcanzado.** En esta etapa se ensambló el **prototipo integrado** de LanternGuard a escala: una boya con panel solar y flotadores, un cable multihilo y un módulo sumergible con dos cámaras Arducam Mega, junto a una malla de prueba. El prototipo se probó en laboratorio, sin agua, con las imágenes enviadas por **LoRa** hasta el receptor en tres pruebas exitosas, y el prototipo integrado se muestra en video (Figura 3). Son pruebas de alta fidelidad, propias de TRL 5. La prueba con agua depende de mejorar el sellado de la carcasa. La validación en el mar o en una linterna de cultivo real, la medición de autonomía y el modelo de detección de bioincrustación corresponden a etapas posteriores.
 
 ## 1. Introducción y objetivo
 
 LanternGuard es un sistema para monitorear la bioincrustación en linternas de cultivo de concha de abanico (*Argopecten purpuratus*), en apoyo al ODS 14 (vida submarina). El sistema obtiene imágenes de dos ángulos de la linterna y mide la inclinación del módulo, para apoyar las decisiones de mantenimiento.
 
-En el [TRL 4](../TRL4%20-%20LanternGuard/Readme.md) se probó en banco el subsistema de adquisición de imágenes: dos cámaras, un ESP32-S3 y la recepción de los JPEG en una computadora. El objetivo de esta etapa fue pasar de ese montaje provisional a un **prototipo a escala con todos sus componentes integrados** y probarlo en un ambiente simulado cercano al real. Para ello, las dos cámaras y el ESP32-S3 se incorporaron al prototipo y se sumó la comunicación LoRa entre el módulo y el receptor.
+En el [TRL 4](../TRL4%20-%20LanternGuard/README.md) se probó en banco el subsistema de adquisición de imágenes: dos cámaras, un ESP32-S3 y la recepción de los JPEG en una computadora. El objetivo de esta etapa fue pasar de ese montaje provisional a un **prototipo a escala con todos sus componentes integrados** y probarlo en un ambiente simulado cercano al real. Para ello, las dos cámaras y el ESP32-S3 se incorporaron al prototipo y se sumó la comunicación LoRa entre el módulo y el receptor.
 
 **Pregunta que guió la etapa:** ¿puede el prototipo integrado de LanternGuard (boya, cable, módulo sumergible y cámaras) cumplir sus funciones principales en un ambiente de laboratorio cercano al real?
 
@@ -109,7 +109,7 @@ Este trabajo se apoya en la Directiva N.º 001-2022-CONCYTEC-P (Anexo 1), que de
 </tr>
 <tr>
 <td align="center">Pruebas de las características esperadas</td>
-<td align="center">Video de funcionamiento (Figura 3) y Tabla 4</td>
+<td align="center">Video del prototipo (Figura 3) y Tabla 4</td>
 <td align="center">Evidencia en Figura 3 y Tabla 4</td>
 <td align="center">Informe de desempeño con repeticiones y métricas</td>
 </tr>
@@ -183,7 +183,7 @@ La Directiva espera un ambiente simulado cercano al real. En este proyecto ese a
 <tr>
 <td align="center">Anillos LED y MPU6050</td>
 <td align="center">Tabla 4 y Figura 3</td>
-<td align="center">[PENDIENTE: confirmar si están integrados y probados]</td>
+<td align="center">Anillos LED integrados y encendidos en el prototipo; el MPU6050 no se registró en esta prueba (ensayo propio en TRL 3)</td>
 <td align="center">Sincronizar con la captura y calibrar</td>
 </tr>
 <tr>
@@ -296,7 +296,7 @@ La Directiva espera un ambiente simulado cercano al real. En este proyecto ese a
 <tr>
 <td align="center">Malla negra</td>
 <td align="center">1 malla de prueba</td>
-<td align="center">Representa la superficie de la linterna [PENDIENTE: confirmar]</td>
+<td align="center">Representa la malla de la linterna</td>
 </tr>
 <tr>
 <td align="center">PC, Python y Arduino IDE</td>
@@ -309,7 +309,7 @@ La Directiva espera un ambiente simulado cercano al real. En este proyecto ese a
 
 <h3>&emsp;&emsp;3.2. Entorno de prueba</h3>
 
-El prototipo se probó en laboratorio, **sin agua**, para proteger la electrónica de posibles filtraciones. El módulo sumergible se ubicó con la malla de prueba dentro de un tanque seco (Figura 1) y las cámaras capturaron imágenes de la malla. La prueba con agua queda pendiente hasta mejorar el sellado de la carcasa (sección 7). [PENDIENTE: indicar la iluminación y la distancia de las cámaras a la malla.]
+El prototipo se probó en laboratorio, **sin agua**, para proteger la electrónica de posibles filtraciones. El módulo sumergible se ubicó con la malla de prueba dentro de un tanque seco (Figura 1) y las cámaras capturaron imágenes de la malla. La prueba con agua queda pendiente hasta mejorar el sellado de la carcasa (sección 7). La iluminación fue la de los anillos LED del módulo y la del ambiente del laboratorio. La distancia de las cámaras a la malla no se midió en esta etapa.
 
 ## 4. Metodología y secuencia experimental
 
@@ -317,15 +317,17 @@ El prototipo se probó en laboratorio, **sin agua**, para proteger la electróni
 2. **Energizado y arranque.** Se energizó el sistema y se verificó el inicio de las dos cámaras.
 3. **Captura.** Se solicitó la captura de las dos cámaras sobre la malla de prueba.
 4. **Entrega de datos.** Las imágenes se enviaron por LoRa hasta el receptor.
-5. **Registro.** Se grabó el funcionamiento del conjunto en video (Figura 3).
+5. **Registro.** Se grabó el prototipo integrado en video (Figura 3).
 
 ## 5. Resultados experimentales
 
-<p align="center"><strong><em>Figura 3. Video de funcionamiento del prototipo integrado.</em></strong></p>
+<p align="center"><strong><em>Figura 3. Video del prototipo integrado.</em></strong></p>
 
-<p align="center">[PENDIENTE: video de funcionamiento]</p>
+<p align="center"><a href="03_prototipo_integrado.mp4"><img width="832" alt="Video del prototipo integrado sobre el tanque seco: boya con panel solar y flotadores, y módulo sumergible con la malla de prueba" src="03_prototipo_integrado_portada.jpg" /></a></p>
 
-<p align="center"><em>Nota. El video muestra el prototipo en funcionamiento durante la prueba integrada. Duración: [PENDIENTE].</em></p>
+<p align="center"><a href="03_prototipo_integrado.mp4">Ver el video (03_prototipo_integrado.mp4)</a></p>
+
+<p align="center"><em>Nota. El video recorre el prototipo integrado montado sobre el tanque seco durante la jornada de prueba. Duración: 17 s. Los resultados de captura y envío se resumen en la Tabla 4.</em></p>
 
 <p align="center"><strong>Tabla 4. Resultados de la prueba integrada</strong></p>
 
@@ -341,23 +343,23 @@ El prototipo se probó en laboratorio, **sin agua**, para proteger la electróni
 <tbody>
 <tr>
 <td align="center">Captura de imágenes de los dos lados de la malla</td>
-<td align="center">Figura 3</td>
+<td align="center">Registro de la prueba del equipo</td>
 <td align="center">Exitosa en 3 pruebas</td>
 </tr>
 <tr>
 <td align="center">Transmisión de las imágenes por LoRa 915 MHz</td>
-<td align="center">Figura 3</td>
+<td align="center">Registro de la prueba del equipo</td>
 <td align="center">Las imágenes llegaron al receptor en 3 pruebas exitosas</td>
 </tr>
 <tr>
 <td align="center">Entrega y guardado de imágenes en el receptor</td>
-<td align="center">Figura 3</td>
-<td align="center">[PENDIENTE: tamaños en bytes y resolución de las imágenes recibidas]</td>
+<td align="center">Registro de la prueba del equipo</td>
+<td align="center">Imágenes JPEG recibidas y guardadas en la PC; el tamaño en bytes y la resolución no se registraron en esta etapa</td>
 </tr>
 <tr>
 <td align="center">Encendido de los anillos LED y lectura del MPU6050</td>
-<td align="center">Figura 3</td>
-<td align="center">[PENDIENTE: confirmar si se probaron en esta etapa]</td>
+<td align="center">Registro de la prueba del equipo</td>
+<td align="center">Anillos LED encendidos; la lectura del MPU6050 no se registró en esta prueba</td>
 </tr>
 <tr>
 <td align="center">Prueba con agua</td>
@@ -368,7 +370,7 @@ El prototipo se probó en laboratorio, **sin agua**, para proteger la electróni
 </table>
 </div>
 
-<p align="center"><em>Nota. Los resultados se tomaron de la prueba de funcionamiento registrada en el video. Se hicieron varias pruebas y tres fueron exitosas. [PENDIENTE: total de intentos.]</em></p>
+<p align="center"><em>Nota. Los resultados corresponden a la prueba de funcionamiento realizada por el equipo. Se hicieron varias pruebas y tres fueron exitosas. El total de intentos no se registró.</em></p>
 
 ## 6. Paquete tecnológico
 
@@ -445,7 +447,7 @@ El paquete tecnológico reúne los conocimientos necesarios para reproducir y op
 ## 8. Conclusiones
 
 1. Se ensambló un prototipo integrado y a escala de LanternGuard, con boya y panel solar, cable multihilo, módulo sumergible con dos brazos para cámaras y malla de prueba (Figuras 1 y 2).
-2. El prototipo se probó en laboratorio, sin agua. Capturó imágenes de la malla de prueba y las envió por LoRa hasta el receptor en tres pruebas exitosas, registradas en video (Figura 3, Tabla 4).
+2. El prototipo se probó en laboratorio, sin agua. Capturó imágenes de la malla de prueba y las envió por LoRa hasta el receptor en tres pruebas exitosas (Tabla 4). El prototipo integrado se muestra en video (Figura 3).
 3. Según la Directiva N.º 001-2022-CONCYTEC-P, estos resultados corresponden a TRL 5: prototipo con componentes integrados, probado en laboratorio en un ambiente simulado en seco, con la prueba en agua pendiente (Tabla 1).
 4. La carcasa de PETG es la principal limitación: presentó filtraciones y no se probó con agua. El paquete tecnológico está en construcción: ya cuenta con el diseño, el listado de partes y las evidencias, y le faltan el firmware, los archivos de fabricación y los manuales (Tabla 5).
 5. Las limitaciones de la sección 7 definen el trabajo hacia TRL 6, que requiere demostrar el prototipo en un entorno operacional controlado y con informe de desempeño.
@@ -480,7 +482,7 @@ El paquete tecnológico reúne los conocimientos necesarios para reproducir y op
 <td align="center">Antecedente</td>
 </tr>
 <tr>
-<td align="center"><a href="../TRL4%20-%20LanternGuard/Readme.md">TRL4 — documento principal</a></td>
+<td align="center"><a href="../TRL4%20-%20LanternGuard/README.md">TRL4 — documento principal</a></td>
 <td align="center">Adquisición dual de imágenes en banco, con la pareja 0001</td>
 <td align="center">Base del prototipo integrado</td>
 </tr>
@@ -519,18 +521,18 @@ El paquete tecnológico reúne los conocimientos necesarios para reproducir y op
 <tbody>
 <tr>
 <td align="center">1</td>
-<td align="center"><a href="evidencias/fotos/01_prototipo_vista_superior.jpg">01_prototipo_vista_superior.jpg</a></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/2c3f3aa6-91b4-45a2-b2c6-d43cddb277d3">Fotografía de la Figura 1</a></td>
 <td align="center">Fotografía del prototipo</td>
 </tr>
 <tr>
 <td align="center">2</td>
-<td align="center"><a href="evidencias/fotos/02_prototipo_completo_suspendido.jpg">02_prototipo_completo_suspendido.jpg</a></td>
+<td align="center"><a href="https://github.com/user-attachments/assets/56faf09c-a323-4174-8ed4-5a9f27e31199">Fotografía de la Figura 2</a></td>
 <td align="center">Fotografía del prototipo</td>
 </tr>
 <tr>
 <td align="center">3</td>
-<td align="center">[PENDIENTE: enlace o archivo del video]</td>
-<td align="center">Video de funcionamiento</td>
+<td align="center"><a href="03_prototipo_integrado.mp4">03_prototipo_integrado.mp4</a></td>
+<td align="center">Video del prototipo integrado</td>
 </tr>
 </tbody>
 </table>
