@@ -214,13 +214,15 @@ La Directiva espera un ambiente simulado cercano al real. En este proyecto ese a
 
 <p align="center"><strong><em>Figura 1. Vista superior del prototipo.</em></strong></p>
 
-<p align="center"><img src="evidencias/fotos/01_prototipo_vista_superior.jpg" alt="Vista superior del prototipo con panel solar, estructura impresa en 3D, flotadores de botellas y malla negra dentro de un balde verde"></p>
+<p align="center"><img width="1280" height="960" alt="Vista superior del prototipo con panel solar, estructura impresa en 3D, flotadores de botellas y malla negra dentro de un balde verde" src="https://github.com/user-attachments/assets/2c3f3aa6-91b4-45a2-b2c6-d43cddb277d3" /></p>
+
 
 <p align="center"><em>Nota. La boya tiene un panel solar sobre una caja de electrónica, una estructura impresa en 3D y botellas plásticas como flotadores. Debajo cuelga el módulo sumergible con la malla negra.</em></p>
 
 <p align="center"><strong><em>Figura 2. Prototipo completo suspendido.</em></strong></p>
 
-<p align="center"><img src="evidencias/fotos/02_prototipo_completo_suspendido.jpg" alt="Prototipo completo suspendido: boya con panel solar, cable multihilo, módulo sumergible con dos brazos y malla negra"></p>
+
+<p align="center"><img width="1085" height="1450" alt="Prototipo completo suspendido: boya con panel solar, cable multihilo, módulo sumergible con dos brazos y malla negra" src="https://github.com/user-attachments/assets/56faf09c-a323-4174-8ed4-5a9f27e31199" /></p>
 
 <p align="center"><em>Nota. De arriba hacia abajo: boya con panel solar y flotadores, cable multihilo, módulo sumergible con dos brazos de carcasas inclinadas para las cámaras, y malla negra de prueba.</em></p>
 
