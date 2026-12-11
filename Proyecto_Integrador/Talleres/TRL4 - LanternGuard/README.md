@@ -138,15 +138,15 @@ Para TRL 4, el equipo definió como **componentes básicos** los del subsistema 
 
 <p align="center"><strong><em>Figura 1. Vista general del montaje electrónico en banco.</em></strong></p>
 
-![Montaje general sobre mesa con cableado, protoboard y dos anillos](evidencias/fotos/01_montaje_general.jpg)
+<p align="center"><img src="evidencias/fotos/01_montaje_general.jpg" alt="Montaje general sobre mesa con cableado, protoboard y dos anillos"></p>
 
-*Nota. Distribución provisional de los componentes en banco, sin encapsular ni sumergir.*
+<p align="center"><em>Nota. Distribución provisional de los componentes en banco, sin encapsular ni sumergir.</em></p>
 
 <p align="center"><strong><em>Figura 2. Detalle del controlador y las conexiones en protoboard.</em></strong></p>
 
-![Controlador y conexiones provisionales en protoboard](evidencias/fotos/02_montaje_protoboard.jpg)
+<p align="center"><img src="evidencias/fotos/02_montaje_protoboard.jpg" alt="Controlador y conexiones provisionales en protoboard"></p>
 
-*Nota. Detalle del controlador ESP32-S3 y de las conexiones provisionales.*
+<p align="center"><em>Nota. Detalle del controlador ESP32-S3 y de las conexiones provisionales.</em></p>
 
 ### 3.1. Conexiones de referencia
 
@@ -184,23 +184,23 @@ A continuación se describe la secuencia seguida en el laboratorio.
 
 <p align="center"><strong><em>Figura 3. Dos anillos LED encendidos en el banco.</em></strong></p>
 
-![Dos anillos LED iluminados en el montaje experimental](evidencias/fotos/03_anillos_led_funcionando.jpg)
+<p align="center"><img src="evidencias/fotos/03_anillos_led_funcionando.jpg" alt="Dos anillos LED iluminados en el montaje experimental"></p>
 
-*Nota. Los dos anillos emiten luz. La medición de iluminancia, consumo y temperatura, y la sincronización con las cámaras, se realizarán en TRL 5.*
+<p align="center"><em>Nota. Los dos anillos emiten luz. La medición de iluminancia, consumo y temperatura, y la sincronización con las cámaras, se realizarán en TRL 5.</em></p>
 
 ### 4.2. Inicio de las cámaras
 
 <p align="center"><strong><em>Figura 4. Diagnóstico inicial sin confirmación de arranque de CAM1.</em></strong></p>
 
-![Arduino IDE con SPI preparado y último mensaje CAM1 Inicializando](evidencias/capturas/07_inicializacion_doble.png)
+<p align="center"><img src="evidencias/capturas/07_inicializacion_doble.png" alt="Arduino IDE con SPI preparado y último mensaje CAM1 Inicializando"></p>
 
-*Nota. La consola muestra `PI LOM - PRUEBA SPI`, `[SPI] Preparado` y `[CAM1] Inicializando`. Corresponde al diagnóstico previo, antes de que iniciaran las dos cámaras.*
+<p align="center"><em>Nota. La consola muestra <code>PI LOM - PRUEBA SPI</code>, <code>[SPI] Preparado</code> y <code>[CAM1] Inicializando</code>. Corresponde al diagnóstico previo, antes de que iniciaran las dos cámaras.</em></p>
 
 <p align="center"><strong><em>Figura 5. Inicio correcto de las dos cámaras en un ensayo posterior.</em></strong></p>
 
-![Monitor serial con CAM1 Resultado 0, CAM2 Resultado 0 y ambas cámaras listas](evidencias/capturas/08_pruebas_arduino.png)
+<p align="center"><img src="evidencias/capturas/08_pruebas_arduino.png" alt="Monitor serial con CAM1 Resultado 0, CAM2 Resultado 0 y ambas cámaras listas"></p>
 
-*Nota. La consola muestra `[CAM1] Resultado: 0`, `[CAM2] Resultado: 0` y `[SISTEMA] AMBAS CAMARAS LISTAS`. El código visible compara los estados con `CAM_ERR_SUCCESS`.*
+<p align="center"><em>Nota. La consola muestra <code>[CAM1] Resultado: 0</code>, <code>[CAM2] Resultado: 0</code> y <code>[SISTEMA] AMBAS CAMARAS LISTAS</code>. El código visible compara los estados con <code>CAM_ERR_SUCCESS</code>.</em></p>
 
 <p align="center"><strong>Tabla 5. Puesta en marcha de las cámaras</strong></p>
 
@@ -216,9 +216,9 @@ A continuación se describe la secuencia seguida en el laboratorio.
 
 <p align="center"><strong><em>Figura 6. Recepción y guardado local de la pareja 0001 en Python.</em></strong></p>
 
-![Terminal Python con tamaños de CAM1 y CAM2 y confirmación Pareja 0001 recibida](evidencias/capturas/04_recepcion_dual_python.png)
+<p align="center"><img src="evidencias/capturas/04_recepcion_dual_python.png" alt="Terminal Python con tamaños de CAM1 y CAM2 y confirmación Pareja 0001 recibida"></p>
 
-*Nota. La salida muestra la solicitud de dos fotografías, las cantidades recibidas, los tamaños de los JPEG, los descartes y las rutas donde se guardaron. La comunicación de este ensayo es USB serial.*
+<p align="center"><em>Nota. La salida muestra la solicitud de dos fotografías, las cantidades recibidas, los tamaños de los JPEG, los descartes y las rutas donde se guardaron. La comunicación de este ensayo es USB serial.</em></p>
 
 <p align="center"><strong>Tabla 6. Datos de la recepción de la pareja 0001</strong></p>
 
@@ -242,15 +242,15 @@ La evidencia documenta **una pareja completada** (pareja 0001).
 
 <p align="center"><strong><em>Figura 7. Previsualización del JPEG de CAM1 en VS Code.</em></strong></p>
 
-![Captura de pantalla de camara1_0001.jpg abierta en VS Code con imagen oscura](evidencias/capturas/05_fotografia_camara_1.png)
+<p align="center"><img src="evidencias/capturas/05_fotografia_camara_1.png" alt="Captura de pantalla de camara1_0001.jpg abierta en VS Code con imagen oscura"></p>
 
-*Nota. Previsualización del archivo `camara1_0001.jpg` en VS Code (captura de pantalla). Se reconoce una escena de interior con poca luz.*
+<p align="center"><em>Nota. Previsualización del archivo <code>camara1_0001.jpg</code> en VS Code (captura de pantalla). Se reconoce una escena de interior con poca luz.</em></p>
 
 <p align="center"><strong><em>Figura 8. Previsualización del JPEG de CAM2 en VS Code.</em></strong></p>
 
-![Captura de pantalla de camara2_0001.jpg abierta en VS Code con orientación distinta](evidencias/capturas/06_fotografia_camara_2.png)
+<p align="center"><img src="evidencias/capturas/06_fotografia_camara_2.png" alt="Captura de pantalla de camara2_0001.jpg abierta en VS Code con orientación distinta"></p>
 
-*Nota. Previsualización del archivo `camara2_0001.jpg` en VS Code (captura de pantalla). Se ve una orientación distinta y poca luz. La calibración de la orientación y de la exposición se realizará en TRL 5.*
+<p align="center"><em>Nota. Previsualización del archivo <code>camara2_0001.jpg</code> en VS Code (captura de pantalla). Se ve una orientación distinta y poca luz. La calibración de la orientación y de la exposición se realizará en TRL 5.</em></p>
 
 ### 5.2. Estado del MPU6050
 
